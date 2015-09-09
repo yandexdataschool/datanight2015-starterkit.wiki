@@ -6,7 +6,7 @@ Reproducible Experiment Platform(REP) - это набор инструменто
 
 2. Запустите контейнер `yandex/rep-datanight:1509.1` с открытым 8888 портом и примонтированным volume `/work`:
  * Видео-инструкция для Kitematic: https://www.youtube.com/watch?v=I1Z5bsLdt6E&feature=youtu.be
- * В терминале:
+ * Или в терминах командной строки:
 ```
 export DATA_DIR=$HOME/datanight
 mkdir $DATA_DIR
